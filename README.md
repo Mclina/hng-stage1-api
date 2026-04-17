@@ -1,6 +1,6 @@
 # HNG14 Stage 1 - Personal API (Python/FastAPI)
 
-This project is a simple REST API built with Python and FastAPI as part of the HNG12 DevOps Stage 1 task. It is deployed on an AWS Ubuntu instance using Nginx as a reverse proxy and managed by a systemd service for persistence.
+This project is a simple REST API built with Python and FastAPI as part of the HNG14 DevOps Stage 1 task. It is deployed on an AWS Ubuntu instance using Nginx as a reverse proxy and managed by a systemd service for persistence.
 
 ## 🚀 Features
 - **FastAPI Framework:** High-performance Python backend.
